@@ -2,6 +2,8 @@
 
 A full-stack, AI-powered application with a premium anti-gravity design aesthetic.
 
+**🌍 Live Demo:** [https://resume-cheker.vercel.app/](https://resume-cheker.vercel.app/)
+
 ---
 
 ## 🚀 Quick Start
