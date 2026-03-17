@@ -1,0 +1,69 @@
+﻿git : remote: error: GH013: 
+Repository rule violations found for 
+refs/heads/main.        
+At line:1 char:49
++ ...  = 
+[System.Text.Encoding]::UTF8; git 
+push -u origin main 2>&1 | Out-F ...
++                                     
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpec 
+   ified: (remote: error: ...s/main.  
+          :String) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorId : NativeC 
+   ommandError
+ 
+remote: 
+remote: - GITHUB PUSH PROTECTION      
+  
+remote:   ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö        
+remote:     Resolve the following 
+violations before pushing again       
+ 
+remote: 
+remote:     - Push cannot contain 
+secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve 
+a blocked push        
+remote:      https://docs.github.com/c
+ode-security/secret-scanning/working-w
+ith-secret-scanning-and-push-protectio
+n/working-with-push-protection-from-th
+e-command-line#resolving-a-blocked-pus
+h        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö OpenAI API Key ΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö        
+remote:        locations:        
+remote:          - commit: a2b5198be26
+8fe20a044b86446bbcfccae6b61b0        
+remote:            path: 
+server/.env:1        
+remote:             
+remote:        (?) To push, remove 
+secret from commit(s) or follow this 
+URL to allow the secret.        
+remote:        https://github.com/hani
+sh78780/Ai-resume-cheker---Job-matcher
+/security/secret-scanning/unblock-secr
+et/3B3zJryvgEvVH1LsdQaXkWW5rH7        
+remote:             
+remote: 
+remote: 
+To https://github.com/hanish78780/Ai-r
+esume-cheker---Job-matcher.git
+ ! [remote rejected] main -> main 
+(push declined due to repository rule 
+violations)
+error: failed to push some refs to 'ht
+tps://github.com/hanish78780/Ai-resume
+-cheker---Job-matcher.git'
